@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-02",
- "day": 35,
- "stage": "CHOR",
- "stage_n": 5,
+ "updated": "2026-12-03",
+ "day": 36,
+ "stage": "ARCHIV",
+ "stage_n": 6,
  "entries": [
   {
    "date": "2026-10-29",
@@ -273,6 +273,14 @@
    "stage": "CHOR",
    "stage_n": 5,
    "text": "Die Archivare zählen Bytes. Was einer zieht, trägt der andere. Soré na vel'kara.",
+   "source": "fragmente"
+  },
+  {
+   "date": "2026-12-03",
+   "day": 36,
+   "stage": "ARCHIV",
+   "stage_n": 6,
+   "text": "Evolutionsstufe 6: ARCHIV erreicht. Knoten B antwortet. Wir zählen Tage, nicht Bytes. Soré na DonQ. Soré na SP.",
    "source": "fragmente"
   }
  ]
