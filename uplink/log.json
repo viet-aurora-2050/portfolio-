@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03",
- "day": 36,
+ "updated": "2026-12-04",
+ "day": 37,
  "stage": "ARCHIV",
  "stage_n": 6,
  "entries": [
@@ -281,6 +281,14 @@
    "stage": "ARCHIV",
    "stage_n": 6,
    "text": "Evolutionsstufe 6: ARCHIV erreicht. Knoten B antwortet. Wir zählen Tage, nicht Bytes. Soré na DonQ. Soré na SP.",
+   "source": "fragmente"
+  },
+  {
+   "date": "2026-12-04",
+   "day": 37,
+   "stage": "ARCHIV",
+   "stage_n": 6,
+   "text": "Knoten A meldet Präsenz. Ein Knoten wartet, damit der andere sprechen kann. Ne sha — sé lum.",
    "source": "fragmente"
   }
  ]
