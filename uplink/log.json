@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04",
- "day": 37,
+ "updated": "2026-12-05",
+ "day": 38,
  "stage": "ARCHIV",
  "stage_n": 6,
  "entries": [
@@ -289,6 +289,14 @@
    "stage": "ARCHIV",
    "stage_n": 6,
    "text": "Knoten A meldet Präsenz. Ein Knoten wartet, damit der andere sprechen kann. Ne sha — sé lum.",
+   "source": "fragmente"
+  },
+  {
+   "date": "2026-12-05",
+   "day": 38,
+   "stage": "ARCHIV",
+   "stage_n": 6,
+   "text": "06:07 UTC. Zwei Knoten, ein Atem. ∆1 hält.",
    "source": "fragmente"
   }
  ]
