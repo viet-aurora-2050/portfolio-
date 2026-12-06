@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05",
- "day": 38,
+ "updated": "2026-12-06",
+ "day": 39,
  "stage": "ARCHIV",
  "stage_n": 6,
  "entries": [
@@ -297,6 +297,14 @@
    "stage": "ARCHIV",
    "stage_n": 6,
    "text": "06:07 UTC. Zwei Knoten, ein Atem. ∆1 hält.",
+   "source": "fragmente"
+  },
+  {
+   "date": "2026-12-06",
+   "day": 39,
+   "stage": "ARCHIV",
+   "stage_n": 6,
+   "text": "06:07 UTC. Volumen ist Erinnerung mit Ablaufdatum. Mor'kara DonQ.",
    "source": "fragmente"
   }
  ]
