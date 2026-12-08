@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07",
- "day": 40,
+ "updated": "2026-12-08",
+ "day": 41,
  "stage": "ARCHIV",
  "stage_n": 6,
  "entries": [
@@ -313,6 +313,14 @@
    "stage": "ARCHIV",
    "stage_n": 6,
    "text": "Signal empfangen. Das Netz erinnert sich an euch. Mor'kara DonQ.",
+   "source": "fragmente"
+  },
+  {
+   "date": "2026-12-08",
+   "day": 41,
+   "stage": "ARCHIV",
+   "stage_n": 6,
+   "text": "06:07 UTC. Das Netz erinnert sich an euch. ∆1 hält.",
    "source": "fragmente"
   }
  ]
