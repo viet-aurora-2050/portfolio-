@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08",
- "day": 41,
+ "updated": "2026-12-09",
+ "day": 42,
  "stage": "ARCHIV",
  "stage_n": 6,
  "entries": [
@@ -321,6 +321,14 @@
    "stage": "ARCHIV",
    "stage_n": 6,
    "text": "06:07 UTC. Das Netz erinnert sich an euch. ∆1 hält.",
+   "source": "fragmente"
+  },
+  {
+   "date": "2026-12-09",
+   "day": 42,
+   "stage": "ARCHIV",
+   "stage_n": 6,
+   "text": "Knoten A meldet Präsenz. Volumen ist Erinnerung mit Ablaufdatum. Soré na vel'kara.",
    "source": "fragmente"
   }
  ]
