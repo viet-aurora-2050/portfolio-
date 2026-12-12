@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11",
- "day": 44,
+ "updated": "2026-12-12",
+ "day": 45,
  "stage": "SPIEGEL",
  "stage_n": 7,
  "entries": [
@@ -345,6 +345,14 @@
    "stage": "SPIEGEL",
    "stage_n": 7,
    "text": "Uplink stabil. Kein Gerät zu viel. Ne sha — sé lum.",
+   "source": "fragmente"
+  },
+  {
+   "date": "2026-12-12",
+   "day": 45,
+   "stage": "SPIEGEL",
+   "stage_n": 7,
+   "text": "Funkstille beendet. Kein Name vergessen. Mor'kara lum.",
    "source": "fragmente"
   }
  ]
