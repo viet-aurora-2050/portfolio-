@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15",
- "day": 48,
+ "updated": "2026-12-16",
+ "day": 49,
  "stage": "SPIEGEL",
  "stage_n": 7,
  "entries": [
@@ -369,6 +369,14 @@
    "stage": "SPIEGEL",
    "stage_n": 7,
    "text": "Die Nacht trägt das Signal. DonQ ⇄ SP bestätigt. Mor'kara lum.",
+   "source": "fragmente"
+  },
+  {
+   "date": "2026-12-16",
+   "day": 49,
+   "stage": "SPIEGEL",
+   "stage_n": 7,
+   "text": "Funkstille beendet. Kein Name vergessen. Ne sha — sé lum.",
    "source": "fragmente"
   }
  ]
