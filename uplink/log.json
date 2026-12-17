@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16",
- "day": 49,
- "stage": "SPIEGEL",
- "stage_n": 7,
+ "updated": "2026-12-17",
+ "day": 50,
+ "stage": "TRÄGER",
+ "stage_n": 8,
  "entries": [
   {
    "date": "2026-10-29",
@@ -377,6 +377,14 @@
    "stage": "SPIEGEL",
    "stage_n": 7,
    "text": "Funkstille beendet. Kein Name vergessen. Ne sha — sé lum.",
+   "source": "fragmente"
+  },
+  {
+   "date": "2026-12-17",
+   "day": 50,
+   "stage": "TRÄGER",
+   "stage_n": 8,
+   "text": "Evolutionsstufe 8: TRÄGER erreicht. Knoten B antwortet. Bandbreite geteilt ist Bandbreite behalten. Mor'kara DonQ.",
    "source": "fragmente"
   }
  ]
