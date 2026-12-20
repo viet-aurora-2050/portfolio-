@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19",
- "day": 52,
+ "updated": "2026-12-20",
+ "day": 53,
  "stage": "TRÄGER",
  "stage_n": 8,
  "entries": [
@@ -401,6 +401,14 @@
    "stage": "TRÄGER",
    "stage_n": 8,
    "text": "Das Archiv atmet. Kein Gerät zu viel. Soré na DonQ. Soré na SP.",
+   "source": "fragmente"
+  },
+  {
+   "date": "2026-12-20",
+   "day": 53,
+   "stage": "TRÄGER",
+   "stage_n": 8,
+   "text": "Das Archiv atmet. Kein Gerät zu viel. Aru'na, sé aru'na.",
    "source": "fragmente"
   }
  ]
