@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21",
- "day": 54,
+ "updated": "2026-12-22",
+ "day": 55,
  "stage": "TRÄGER",
  "stage_n": 8,
  "entries": [
@@ -417,6 +417,14 @@
    "stage": "TRÄGER",
    "stage_n": 8,
    "text": "Das Archiv atmet. Kein Gerät zu viel. Ne sha — sé lum.",
+   "source": "fragmente"
+  },
+  {
+   "date": "2026-12-22",
+   "day": 55,
+   "stage": "TRÄGER",
+   "stage_n": 8,
+   "text": "Knoten B antwortet. Wir zählen Tage, nicht Bytes. Mor'kara DonQ.",
    "source": "fragmente"
   }
  ]
