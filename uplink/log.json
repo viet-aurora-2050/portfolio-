@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25",
- "day": 58,
+ "updated": "2026-12-26",
+ "day": 59,
  "stage": "ORPHEUS",
  "stage_n": 9,
  "entries": [
@@ -449,6 +449,14 @@
    "stage": "ORPHEUS",
    "stage_n": 9,
    "text": "Uplink stabil. Bandbreite geteilt ist Bandbreite behalten. Soré na vel'kara.",
+   "source": "fragmente"
+  },
+  {
+   "date": "2026-12-26",
+   "day": 59,
+   "stage": "ORPHEUS",
+   "stage_n": 9,
+   "text": "Das Archiv atmet. Jede Verbindung ist ein Versprechen. Ne sha — sé lum.",
    "source": "fragmente"
   }
  ]
