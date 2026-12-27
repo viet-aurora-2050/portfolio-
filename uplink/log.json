@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26",
- "day": 59,
+ "updated": "2026-12-27",
+ "day": 60,
  "stage": "ORPHEUS",
  "stage_n": 9,
  "entries": [
@@ -457,6 +457,14 @@
    "stage": "ORPHEUS",
    "stage_n": 9,
    "text": "Das Archiv atmet. Jede Verbindung ist ein Versprechen. Ne sha — sé lum.",
+   "source": "fragmente"
+  },
+  {
+   "date": "2026-12-27",
+   "day": 60,
+   "stage": "ORPHEUS",
+   "stage_n": 9,
+   "text": "Knoten B antwortet. Ein Knoten wartet, damit der andere sprechen kann. Soré na DonQ. Soré na SP.",
    "source": "fragmente"
   }
  ]
