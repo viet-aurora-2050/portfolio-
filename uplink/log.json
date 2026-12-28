@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27",
- "day": 60,
+ "updated": "2026-12-28",
+ "day": 61,
  "stage": "ORPHEUS",
  "stage_n": 9,
  "entries": [
@@ -465,6 +465,14 @@
    "stage": "ORPHEUS",
    "stage_n": 9,
    "text": "Knoten B antwortet. Ein Knoten wartet, damit der andere sprechen kann. Soré na DonQ. Soré na SP.",
+   "source": "fragmente"
+  },
+  {
+   "date": "2026-12-28",
+   "day": 61,
+   "stage": "ORPHEUS",
+   "stage_n": 9,
+   "text": "Die Archivare zählen Bytes. Jede Verbindung ist ein Versprechen. Mor'kara DonQ.",
    "source": "fragmente"
   }
  ]
