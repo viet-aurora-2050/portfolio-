@@ -1,17 +1,9 @@
 {
- "updated": "2027-01-01",
- "day": 65,
+ "updated": "2027-01-02",
+ "day": 66,
  "stage": "NODE 7",
  "stage_n": 10,
  "entries": [
-  {
-   "date": "2026-11-01",
-   "day": 4,
-   "stage": "KEIM",
-   "stage_n": 1,
-   "text": "Die Nacht trägt das Signal. Kein Gerät zu viel. ∆1 hält.",
-   "source": "fragmente"
-  },
   {
    "date": "2026-11-02",
    "day": 5,
@@ -482,6 +474,14 @@
    "stage": "NODE 7",
    "stage_n": 10,
    "text": "Vier Lichter im Netz. Jede Verbindung ist ein Versprechen. ∆1 hält.",
+   "source": "fragmente"
+  },
+  {
+   "date": "2027-01-02",
+   "day": 66,
+   "stage": "NODE 7",
+   "stage_n": 10,
+   "text": "06:07 UTC. Was einer zieht, trägt der andere. Aru'na, sé aru'na.",
    "source": "fragmente"
   }
  ]
